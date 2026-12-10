@@ -81,7 +81,7 @@ I am a student exploring the world of programming through Python and web technol
 ## 📈 Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-- Dec 8, 2026: pushed 1 commit to [Jaskaran9880/block34-campus-nav](https://github.com/Jaskaran9880/block34-campus-nav).
+_No recent public activity was found._
 <!-- AUTO:ACTIVITY:END -->
 
 ---
