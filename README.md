@@ -70,12 +70,6 @@ I am a student exploring software development through Android apps built with Ko
   <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api/top-langs/?username=Jaskaran9880&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
 </div>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Jaskaran9880&theme=onestar&no-frame=false&no-bg=true&row=1&margin-w=10" alt="GitHub Trophies" />
-</p>
-
 ## 🐍 Contribution Snake
 
 <!-- Snake animation — auto-generated every 12 hours via GitHub Actions -->

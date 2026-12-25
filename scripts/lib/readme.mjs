@@ -151,12 +151,6 @@ ${renderTechStack(config.techStack)}
   <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api/top-langs/?username=${username}&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
 </div>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=${username}&theme=onestar&no-frame=false&no-bg=true&row=1&margin-w=10" alt="GitHub Trophies" />
-</p>
-
 ## 🐍 Contribution Snake
 
 <!-- Snake animation — auto-generated every 12 hours via GitHub Actions -->
