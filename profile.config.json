@@ -3,51 +3,69 @@
   "profile": {
     "name": "Jaskaranpreet Singh",
     "username": "Jaskaran9880",
-    "headline": "Student at LPU",
+    "headline": "Android & Python Developer | LPU Student",
     "affiliation": "Lovely Professional University",
     "location": "Hoshiarpur, Punjab",
-    "status": "Learning",
+    "status": "Building",
     "about": [
-      "Student at Lovely Professional University exploring Python, web development, and building practical projects.",
-      "Currently learning and growing my skills in software development, one commit at a time."
+      "Student at Lovely Professional University building practical Android and web projects with Kotlin, Jetpack Compose, Python, and JavaScript.",
+      "Currently maintaining Limusic for Android — Enhanced Fork, a personal build of the open-source Kotlin music client with manual tap-to-crossfade, queue fixes, and signed releases with in-app updates.",
+      "Learning in public and growing my software development skills one commit at a time."
     ]
   },
   "research": {
-    "primary": "Web Development",
-    "direction": "Building practical applications",
-    "themes": "Python / Web / Learning",
-    "narrative": "I am a student exploring the world of programming through Python and web technologies, focused on building real projects that solve everyday problems."
+    "primary": "Android & Web Development",
+    "direction": "Building practical apps",
+    "themes": "Kotlin / Android / Python / Web",
+    "narrative": "I am a student exploring software development through Android apps built with Kotlin and Jetpack Compose, along with Python and web technologies, focused on building real projects that solve everyday problems."
   },
   "focus": [
+    {
+      "name": "Android Development",
+      "description": "Building Kotlin and Jetpack Compose apps; currently enhancing Limusic for Android with playback features, queue fixes, and release tooling."
+    },
     {
       "name": "Python",
       "description": "Building foundational skills in Python programming through projects and practice."
     },
     {
       "name": "Web Development",
-      "description": "Learning HTML, CSS, and modern web frameworks to create interactive applications."
+      "description": "Building interactive web apps with HTML, CSS, and JavaScript."
     }
   ],
   "projects": [
     {
+      "name": "Limusic Enhanced",
+      "url": "https://github.com/Jaskaran9880/limusic-android",
+      "homepage": "https://github.com/Jaskaran9880/limusic-android/releases/latest",
+      "focus": "Android / Kotlin",
+      "summary": "Enhanced fork of Limusic for Android with manual tap-to-crossfade, queue fixes, fork self-updates, and signed arm64 + universal releases.",
+      "heroLabel": "Android music app"
+    },
+    {
       "name": "Portfolio",
       "url": "https://github.com/Jaskaran9880/Jaskaran9880",
-      "homepage": "https://jaskarans-portfolio.vercel.app",
-      "focus": "Personal profile",
-      "summary": "My animated GitHub profile built with the Profile Console starter kit.",
-      "heroLabel": "Profile"
+      "homepage": "https://jaskaranpreet.runs-on.dev/",
+      "focus": "Personal portfolio",
+      "summary": "My personal portfolio and animated GitHub profile, showcasing my projects and journey in software development.",
+      "heroLabel": "Portfolio"
     }
   ],
   "techStack": [
+    "Kotlin",
+    "Android",
+    "Jetpack Compose",
     "Python",
     "HTML",
     "CSS",
-    "JavaScript"
+    "JavaScript",
+    "Git",
+    "GitHub"
   ],
   "now": [
+    "Building and maintaining Limusic for Android (Enhanced Fork) in Kotlin and Jetpack Compose",
     "Building Python projects and strengthening fundamentals",
-    "Learning modern web development (HTML, CSS, JavaScript)",
-    "Improving my GitHub profile and contributing to open source"
+    "Learning modern web development (HTML, CSS, JavaScript)"
   ],
   "links": [
     {
@@ -60,7 +78,7 @@
     {
       "label": "Portfolio",
       "value": "Visit",
-      "url": "https://jaskarans-portfolio.vercel.app",
+      "url": "https://jaskaranpreet.runs-on.dev/",
       "logo": "vercel",
       "color": "D97706"
     },
@@ -86,5 +104,5 @@
   "appearance": {
     "palette": "solar"
   },
-  "footer": "Learning in public — building projects and sharing the journey."
+  "footer": "Learning in public — building Android apps and sharing the journey."
 }

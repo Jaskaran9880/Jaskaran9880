@@ -1,10 +1,10 @@
 {
   "generator": "agent-console-v1",
-  "version": "0add2b5c",
+  "version": "2726f2f6",
   "assets": {
-    "desktopDark": "agent-console-0add2b5c-dark.svg",
-    "desktopLight": "agent-console-0add2b5c-light.svg",
-    "mobileDark": "agent-console-0add2b5c-mobile-dark.svg",
-    "mobileLight": "agent-console-0add2b5c-mobile-light.svg"
+    "desktopDark": "agent-console-2726f2f6-dark.svg",
+    "desktopLight": "agent-console-2726f2f6-light.svg",
+    "mobileDark": "agent-console-2726f2f6-mobile-dark.svg",
+    "mobileLight": "agent-console-2726f2f6-mobile-light.svg"
   }
 }
