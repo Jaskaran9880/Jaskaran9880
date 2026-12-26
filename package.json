@@ -15,7 +15,8 @@
     "generate:demo": "node scripts/generate-demo.mjs",
     "activity": "node scripts/update-activity.mjs",
     "validate": "node scripts/validate.mjs",
-    "check": "npm run validate"
+    "check": "npm run validate",
+    "signal": "node scripts/generate-signal.mjs"
   },
   "keywords": [
     "github-profile",
