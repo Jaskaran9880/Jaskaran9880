@@ -14,8 +14,8 @@ function badgeSegment(value) {
 
 function renderLinks(links) {
   return links.map((link) => {
-    const logo = link.logo ? `&logo=${encodeURIComponent(link.logo)}&logoColor=white` : "";
-    const image = `https://img.shields.io/badge/${badgeSegment(link.label)}-${badgeSegment(link.value)}-${link.color}?style=for-the-badge${logo}`;
+    const logo = link.logo ? `&logo=${encodeURIComponent(link.logo)}&logoColor=F5A524` : "";
+    const image = `https://img.shields.io/badge/${badgeSegment(link.label)}-${badgeSegment(link.value)}-D97706?style=for-the-badge&labelColor=1A130D${logo}`;
     return `  <a href="${link.url}"><img alt="${link.label}" src="${image}"></a>`;
   }).join("\n");
 }
@@ -49,9 +49,9 @@ function renderTechStack(items) {
   return items.map((item) => {
     const style = techBadgeStyles[item];
     if (style) {
-      return `<img alt="${escapeCell(item)}" src="https://img.shields.io/badge/${badgeSegment(item)}-${style.color}?style=for-the-badge&logo=${style.logo}&logoColor=white">`;
+      return `<img alt="${escapeCell(item)}" src="https://img.shields.io/badge/${badgeSegment(item)}-3B2A1A?style=for-the-badge&logo=${style.logo}&logoColor=F5A524&labelColor=1A130D">`;
     }
-    return `<img alt="${escapeCell(item)}" src="https://img.shields.io/badge/${badgeSegment(item)}-6C757D?style=for-the-badge">`;
+    return `<img alt="${escapeCell(item)}" src="https://img.shields.io/badge/${badgeSegment(item)}-3B2A1A?style=for-the-badge&labelColor=1A130D">`;
   }).join("\n");
 }
 
@@ -99,11 +99,11 @@ export async function generateProfileReadme({ config, manifest, readmePath }) {
   const existingActivity = await readExistingActivity(readmePath);
   const activity = existingActivity || "_Recent public activity will appear here after the workflow runs._";
   const activitySection = config.activity.enabled
-    ? `\n## 📈 Recent Activity\n\n${ACTIVITY_START}\n${activity}\n${ACTIVITY_END}\n`
+    ? `\n## 🔶 Recent Activity\n\n${ACTIVITY_START}\n${activity}\n${ACTIVITY_END}\n`
     : "";
   const about = config.profile.about.join("\n\n");
   const nowSection = config.now && config.now.length > 0
-    ? `\n## 🔄 Now\n\n${renderNow(config.now)}\n`
+    ? `\n## 🔶 Now\n\n${renderNow(config.now)}\n`
     : "";
   const username = config.profile.username;
 
@@ -122,23 +122,23 @@ export async function generateProfileReadme({ config, manifest, readmePath }) {
 ${renderLinks(config.links)}
 </p>
 
-## 👋 About Me
+## 🔶 About Me
 
 ${about}
 ${nowSection}
-## 🎯 Current Focus
+## 🔶 Current Focus
 
 ${renderFocus(config.focus)}
 
-## 💼 Featured Work
+## 🔶 Featured Work
 
 ${renderProjects(config.projects)}
 
-## 🧭 Research Direction
+## 🔶 Research Direction
 
 ${config.research.narrative}
 
-## 🛠️ Tech Stack
+## 🔶 Tech Stack
 
 <p align="center">
 ${renderTechStack(config.techStack)}
@@ -154,14 +154,14 @@ ${renderTechStack(config.techStack)}
   <img src="./assets/signal/profile-signal.svg" alt="Profile signal" width="100%">
 </p>
 
-## 📊 GitHub Stats
+## 🔶 GitHub Stats
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api?username=${username}&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api/top-langs/?username=${username}&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api?username=${username}&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&border_color=3B2A1A&border_radius=16&bg_color=17110C&title_color=F5A524&text_color=F5F0E8&icon_color=F5A524" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api/top-langs/?username=${username}&layout=compact&langs_count=8&border_color=3B2A1A&border_radius=16&bg_color=17110C&title_color=F5A524&text_color=F5F0E8&icon_color=F5A524" alt="Top languages" />
 </div>
 
-## 🐍 Contribution Snake
+## 🔶 Contribution Snake
 
 <!-- Snake animation — auto-generated every 12 hours via GitHub Actions -->
 <div align="center">
@@ -175,7 +175,7 @@ ${activitySection}
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=${username}&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=${username}&style=for-the-badge&color=D97706&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 <p align="center">

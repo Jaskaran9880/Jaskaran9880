@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jaskaran9880"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Jaskaran9880-0B1220?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://jaskaranpreet.runs-on.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-D97706?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/jaskaranpreet-s"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-jaskaranpreet--s-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.instagram.com/jaskaran_9880"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-jaskaran__9880-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://github.com/Jaskaran9880"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Jaskaran9880-D97706?style=for-the-badge&labelColor=1A130D&logo=github&logoColor=F5A524"></a>
+  <a href="https://jaskaranpreet.runs-on.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-D97706?style=for-the-badge&labelColor=1A130D&logo=vercel&logoColor=F5A524"></a>
+  <a href="https://www.linkedin.com/in/jaskaranpreet-s"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-jaskaranpreet--s-D97706?style=for-the-badge&labelColor=1A130D&logo=linkedin&logoColor=F5A524"></a>
+  <a href="https://www.instagram.com/jaskaran_9880"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-jaskaran__9880-D97706?style=for-the-badge&labelColor=1A130D&logo=instagram&logoColor=F5A524"></a>
 </p>
 
-## 👋 About Me
+## 🔶 About Me
 
 Student at Lovely Professional University building practical Android and web projects with Kotlin, Jetpack Compose, Python, and JavaScript.
 
@@ -24,13 +24,13 @@ Currently maintaining Limusic for Android — Enhanced Fork, a personal build of
 
 Learning in public and growing my software development skills one commit at a time.
 
-## 🔄 Now
+## 🔶 Now
 
 - Building and maintaining Limusic for Android (Enhanced Fork) in Kotlin and Jetpack Compose
 - Building Python projects and strengthening fundamentals
 - Learning modern web development (HTML, CSS, JavaScript)
 
-## 🎯 Current Focus
+## 🔶 Current Focus
 
 | Area | What I am exploring |
 | --- | --- |
@@ -38,29 +38,29 @@ Learning in public and growing my software development skills one commit at a ti
 | **Python** | Building foundational skills in Python programming through projects and practice. |
 | **Web Development** | Building interactive web apps with HTML, CSS, and JavaScript. |
 
-## 💼 Featured Work
+## 🔶 Featured Work
 
 | Project | Focus | Why it matters |
 | --- | --- | --- |
 | [**Limusic Enhanced**](https://github.com/Jaskaran9880/limusic-android) | Android / Kotlin | Enhanced fork of Limusic for Android with manual tap-to-crossfade, queue fixes, fork self-updates, and signed arm64 + universal releases. [Live](https://github.com/Jaskaran9880/limusic-android/releases/latest) |
 | [**Portfolio**](https://github.com/Jaskaran9880/Jaskaran9880) | Personal portfolio | My personal portfolio and animated GitHub profile, showcasing my projects and journey in software development. [Live](https://jaskaranpreet.runs-on.dev/) |
 
-## 🧭 Research Direction
+## 🔶 Research Direction
 
 I am a student exploring software development through Android apps built with Kotlin and Jetpack Compose, along with Python and web technologies, focused on building real projects that solve everyday problems.
 
-## 🛠️ Tech Stack
+## 🔶 Tech Stack
 
 <p align="center">
-<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
-<img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
-<img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white">
-<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-3B2A1A?style=for-the-badge&logo=kotlin&logoColor=F5A524&labelColor=1A130D">
+<img alt="Android" src="https://img.shields.io/badge/Android-3B2A1A?style=for-the-badge&logo=android&logoColor=F5A524&labelColor=1A130D">
+<img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-3B2A1A?style=for-the-badge&logo=jetpackcompose&logoColor=F5A524&labelColor=1A130D">
+<img alt="Python" src="https://img.shields.io/badge/Python-3B2A1A?style=for-the-badge&logo=python&logoColor=F5A524&labelColor=1A130D">
+<img alt="HTML" src="https://img.shields.io/badge/HTML-3B2A1A?style=for-the-badge&logo=html5&logoColor=F5A524&labelColor=1A130D">
+<img alt="CSS" src="https://img.shields.io/badge/CSS-3B2A1A?style=for-the-badge&logo=css3&logoColor=F5A524&labelColor=1A130D">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-3B2A1A?style=for-the-badge&logo=javascript&logoColor=F5A524&labelColor=1A130D">
+<img alt="Git" src="https://img.shields.io/badge/Git-3B2A1A?style=for-the-badge&logo=git&logoColor=F5A524&labelColor=1A130D">
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-3B2A1A?style=for-the-badge&logo=github&logoColor=F5A524&labelColor=1A130D">
 </p>
 
 ## 📈 Contribution Graph
@@ -73,14 +73,14 @@ I am a student exploring software development through Android apps built with Ko
   <img src="./assets/signal/profile-signal.svg" alt="Profile signal" width="100%">
 </p>
 
-## 📊 GitHub Stats
+## 🔶 GitHub Stats
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api?username=Jaskaran9880&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api/top-langs/?username=Jaskaran9880&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api?username=Jaskaran9880&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&border_color=3B2A1A&border_radius=16&bg_color=17110C&title_color=F5A524&text_color=F5F0E8&icon_color=F5A524" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api/top-langs/?username=Jaskaran9880&layout=compact&langs_count=8&border_color=3B2A1A&border_radius=16&bg_color=17110C&title_color=F5A524&text_color=F5F0E8&icon_color=F5A524" alt="Top languages" />
 </div>
 
-## 🐍 Contribution Snake
+## 🔶 Contribution Snake
 
 <!-- Snake animation — auto-generated every 12 hours via GitHub Actions -->
 <div align="center">
@@ -91,7 +91,7 @@ I am a student exploring software development through Android apps built with Ko
   </picture>
 </div>
 
-## 📈 Recent Activity
+## 🔶 Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
 - Dec 24, 2026: pushed 1 commit to [Jaskaran9880/limusic-android](https://github.com/Jaskaran9880/limusic-android).
@@ -103,7 +103,7 @@ I am a student exploring software development through Android apps built with Ko
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Jaskaran9880&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Jaskaran9880&style=for-the-badge&color=D97706&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 <p align="center">

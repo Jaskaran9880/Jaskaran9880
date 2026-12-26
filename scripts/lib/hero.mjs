@@ -20,7 +20,7 @@ const DISPLAY = "'Arial Black', Impact, 'Helvetica Neue', sans-serif";
 async function preparePhoto(sourceBuffer, sourcePath, width, height) {
   try {
     return `data:image/jpeg;base64,${(await sharp(sourceBuffer)
-      .extract({ left: 250, top: 10, width: 540, height: 540 })
+      .extract({ left: 10, top: 0, width: 920, height: 876 })
       .resize(width, height, { fit: "cover" })
       .jpeg({ quality: 84 })
       .toBuffer()).toString("base64")}`;
