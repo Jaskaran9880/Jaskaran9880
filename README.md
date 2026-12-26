@@ -80,16 +80,6 @@ I am a student exploring software development through Android apps built with Ko
   <img width="49%" src="https://github-readme-stats-psi-navy-76.vercel.app/api/top-langs/?username=Jaskaran9880&layout=compact&langs_count=8&border_color=3B2A1A&border_radius=16&bg_color=17110C&title_color=F5A524&text_color=F5F0E8&icon_color=F5A524" alt="Top languages" />
 </div>
 
-## 🔶 Contribution Snake
-
-<!-- Snake animation — auto-generated every 12 hours via GitHub Actions -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jaskaran9880/Jaskaran9880/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jaskaran9880/Jaskaran9880/output/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Jaskaran9880/Jaskaran9880/output/github-snake.svg" />
-  </picture>
-</div>
 
 ## 🔶 Recent Activity
 
