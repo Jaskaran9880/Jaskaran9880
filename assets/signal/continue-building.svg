@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17110C"/><stop offset="1" stop-color="#24170D"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B45309"/><stop offset="0.55" stop-color="#F5A524"/><stop offset="1" stop-color="#FFD08A"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A524" stop-opacity="0.32"/><stop offset="1" stop-color="#F5A524" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D97706"/><stop offset="1" stop-color="#FFD08A"/></linearGradient>
+    <radialGradient id="glow" cx="0.9" cy="0" r="0.8"><stop offset="0" stop-color="#F5A524" stop-opacity="0.22"/><stop offset="1" stop-color="#F5A524" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="1000" height="280" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="280" fill="url(#bg)"/>
+    <rect width="1000" height="280" fill="url(#glow)"/>
+<defs><linearGradient id="thumb0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7A3410"/><stop offset="0.6" stop-color="#D98A3D"/><stop offset="1" stop-color="#F7C982"/></linearGradient><clipPath id="cardclip0"><rect x="50" y="68" width="289.3333333333333" height="190" rx="14"/></clipPath><linearGradient id="thumb1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8C3B1C"/><stop offset="0.6" stop-color="#E07B39"/><stop offset="1" stop-color="#F5B05C"/></linearGradient><clipPath id="cardclip1"><rect x="355.3333333333333" y="68" width="289.3333333333333" height="190" rx="14"/></clipPath><linearGradient id="thumb2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5E2A12"/><stop offset="0.6" stop-color="#B45309"/><stop offset="1" stop-color="#F0A24E"/></linearGradient><clipPath id="cardclip2"><rect x="660.6666666666666" y="68" width="289.3333333333333" height="190" rx="14"/></clipPath></defs>
+    <text x="50" y="46" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F5F0E8">Continue building</text>
+    <text x="262" y="45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A8A29E">currently shipping</text>
+    <text x="950" y="44" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A8A29E">@Jaskaran9880</text>
+    <g clip-path="url(#cardclip0)">
+      <rect x="50" y="68" width="289.3333333333333" height="96" fill="url(#thumb0)"/>
+      <circle cx="305.3333333333333" cy="102" r="40" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="10"/>
+      <circle cx="327.3333333333333" cy="128" r="22" fill="#FFFFFF" fill-opacity="0.1"/>
+      <rect x="50" y="68" width="289.3333333333333" height="96" fill="#140F0C" fill-opacity="0.18"/>
+      <text x="66" y="148" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="900" letter-spacing="0.2" fill="#FFFFFF">LIMUSIC ENHANCED</text>
+      <rect x="50" y="164" width="289.3333333333333" height="94" fill="#FFFFFF" fill-opacity="0.05"/>
+      <text x="66" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#F5A524">S1·E1 <tspan fill="#6E655D" font-weight="400">· Android / Kotlin</tspan></text>
+      <text x="66" y="210" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A8A29E">Enhanced fork of Limusic for Android with</text><text x="66" y="226" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A8A29E">manual tap-to-crossfade, queue fixes, fork…</text>
+    </g>
+    <g clip-path="url(#cardclip1)">
+      <rect x="355.3333333333333" y="68" width="289.3333333333333" height="96" fill="url(#thumb1)"/>
+      <circle cx="610.6666666666666" cy="102" r="40" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="10"/>
+      <circle cx="632.6666666666666" cy="128" r="22" fill="#FFFFFF" fill-opacity="0.1"/>
+      <rect x="355.3333333333333" y="68" width="289.3333333333333" height="96" fill="#140F0C" fill-opacity="0.18"/>
+      <text x="371.3333333333333" y="148" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="900" letter-spacing="0.2" fill="#FFFFFF">PORTFOLIO</text>
+      <rect x="355.3333333333333" y="164" width="289.3333333333333" height="94" fill="#FFFFFF" fill-opacity="0.05"/>
+      <text x="371.3333333333333" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#F5A524">S1·E2 <tspan fill="#6E655D" font-weight="400">· Personal portfolio</tspan></text>
+      <text x="371.3333333333333" y="210" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A8A29E">My personal portfolio and animated GitHub</text><text x="371.3333333333333" y="226" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A8A29E">profile, showcasing my projects and journey in…</text>
+    </g>
+    <g clip-path="url(#cardclip2)">
+      <rect x="660.6666666666666" y="68" width="289.3333333333333" height="96" fill="url(#thumb2)"/>
+      <circle cx="916" cy="102" r="40" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="10"/>
+      <circle cx="938" cy="128" r="22" fill="#FFFFFF" fill-opacity="0.1"/>
+      <rect x="660.6666666666666" y="68" width="289.3333333333333" height="96" fill="#140F0C" fill-opacity="0.18"/>
+      <text x="676.6666666666666" y="148" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="900" letter-spacing="0.2" fill="#FFFFFF">NEOFACE</text>
+      <rect x="660.6666666666666" y="164" width="289.3333333333333" height="94" fill="#FFFFFF" fill-opacity="0.05"/>
+      <text x="676.6666666666666" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#F5A524">S1·E3 <tspan fill="#6E655D" font-weight="400">· Python / C++</tspan></text>
+      <text x="676.6666666666666" y="210" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A8A29E">Open-source face unlock for Windows using a</text><text x="676.6666666666666" y="226" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A8A29E">plain RGB webcam — C++ credential provider +…</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="278.5" rx="23.25" fill="none" stroke="#F5A524" stroke-opacity="0.28" stroke-width="1.5"/>
+</svg>
