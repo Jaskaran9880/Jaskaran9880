@@ -49,6 +49,14 @@
       "focus": "Personal portfolio",
       "summary": "My personal portfolio and animated GitHub profile, showcasing my projects and journey in software development.",
       "heroLabel": "Portfolio"
+    },
+    {
+      "name": "NeoFace",
+      "url": "https://github.com/Jaskaran9880/NeoFace",
+      "homepage": "",
+      "focus": "Python / C++",
+      "summary": "Open-source face unlock for Windows using a plain RGB webcam — C++ credential provider + Python daemon, no IR camera needed.",
+      "heroLabel": "Windows face unlock"
     }
   ],
   "techStack": [
@@ -104,5 +112,11 @@
   "appearance": {
     "palette": "solar"
   },
-  "footer": "Learning in public — building Android apps and sharing the journey."
+  "footer": "Learning in public — building Android apps and sharing the journey.",
+  "heroStats": [
+    "SEASON 04",
+    "4 PUBLIC REPOS",
+    "KOTLIN · PYTHON",
+    "★ 2 STARS"
+  ]
 }

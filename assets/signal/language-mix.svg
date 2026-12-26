@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="388" viewBox="0 0 1000 388" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17110C"/><stop offset="1" stop-color="#24170D"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B45309"/><stop offset="0.55" stop-color="#F5A524"/><stop offset="1" stop-color="#FFD08A"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A524" stop-opacity="0.32"/><stop offset="1" stop-color="#F5A524" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D97706"/><stop offset="1" stop-color="#FFD08A"/></linearGradient>
+    <radialGradient id="glow" cx="0.9" cy="0" r="0.8"><stop offset="0" stop-color="#F5A524" stop-opacity="0.22"/><stop offset="1" stop-color="#F5A524" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="1000" height="388" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="388" fill="url(#bg)"/>
+    <rect width="1000" height="388" fill="url(#glow)"/>
+    <text x="50" y="50" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#F5A524">POWERS · LANGUAGE ACTIVITY</text>
+    <text x="50" y="74" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A8A29E">Code bytes across public repositories · @Jaskaran9880</text>
+    <line x1="50" y1="92" x2="950" y2="92" stroke="#FFFFFF0F"/>
+    <rect x="50" y="114" width="24" height="24" rx="6" fill="#F5A524" fill-opacity="0.22" stroke="#F5A524" stroke-opacity="0.5"/>
+      <text x="62" y="130" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="800" fill="#F5A524">KT</text>
+      <text x="86" y="130" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#F5F0E8">Kotlin</text>
+      <rect x="200" y="119" width="680" height="12" rx="6" fill="#FFFFFF14"/>
+      <rect x="200" y="119" width="591.0" height="12" rx="6" fill="#F5A524"/>
+      <text x="950" y="130" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#A8A29E">86.9%</text>
+    <rect x="50" y="150" width="24" height="24" rx="6" fill="#FFC65C" fill-opacity="0.22" stroke="#FFC65C" stroke-opacity="0.5"/>
+      <text x="62" y="166" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="800" fill="#FFC65C">JS</text>
+      <text x="86" y="166" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#F5F0E8">JavaScript</text>
+      <rect x="200" y="155" width="680" height="12" rx="6" fill="#FFFFFF14"/>
+      <rect x="200" y="155" width="39.9" height="12" rx="6" fill="#FFC65C"/>
+      <text x="950" y="166" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#A8A29E">5.9%</text>
+    <rect x="50" y="186" width="24" height="24" rx="6" fill="#E0961C" fill-opacity="0.22" stroke="#E0961C" stroke-opacity="0.5"/>
+      <text x="62" y="202" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="800" fill="#E0961C">PY</text>
+      <text x="86" y="202" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#F5F0E8">Python</text>
+      <rect x="200" y="191" width="680" height="12" rx="6" fill="#FFFFFF14"/>
+      <rect x="200" y="191" width="33.0" height="12" rx="6" fill="#E0961C"/>
+      <text x="950" y="202" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#A8A29E">4.9%</text>
+    <rect x="50" y="222" width="24" height="24" rx="6" fill="#D97706" fill-opacity="0.22" stroke="#D97706" stroke-opacity="0.5"/>
+      <text x="62" y="238" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="800" fill="#D97706">HT</text>
+      <text x="86" y="238" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#F5F0E8">HTML</text>
+      <rect x="200" y="227" width="680" height="12" rx="6" fill="#FFFFFF14"/>
+      <rect x="200" y="227" width="7.7" height="12" rx="6" fill="#D97706"/>
+      <text x="950" y="238" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#A8A29E">1.1%</text>
+    <rect x="50" y="258" width="24" height="24" rx="6" fill="#A6660F" fill-opacity="0.22" stroke="#A6660F" stroke-opacity="0.5"/>
+      <text x="62" y="274" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="800" fill="#A6660F">PS</text>
+      <text x="86" y="274" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#F5F0E8">PowerShell</text>
+      <rect x="200" y="263" width="680" height="12" rx="6" fill="#FFFFFF14"/>
+      <rect x="200" y="263" width="5.5" height="12" rx="6" fill="#A6660F"/>
+      <text x="950" y="274" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#A8A29E">0.8%</text>
+    <rect x="50" y="294" width="24" height="24" rx="6" fill="#8A7A6A" fill-opacity="0.22" stroke="#8A7A6A" stroke-opacity="0.5"/>
+      <text x="62" y="310" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="800" fill="#8A7A6A">C+</text>
+      <text x="86" y="310" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#F5F0E8">C++</text>
+      <rect x="200" y="299" width="680" height="12" rx="6" fill="#FFFFFF14"/>
+      <rect x="200" y="299" width="4.0" height="12" rx="6" fill="#8A7A6A"/>
+      <text x="950" y="310" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#A8A29E">0.2%</text>
+    <rect x="50" y="330" width="24" height="24" rx="6" fill="#6E655D" fill-opacity="0.22" stroke="#6E655D" stroke-opacity="0.5"/>
+      <text x="62" y="346" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="800" fill="#6E655D">OT</text>
+      <text x="86" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#F5F0E8">Other</text>
+      <rect x="200" y="335" width="680" height="12" rx="6" fill="#FFFFFF14"/>
+      <rect x="200" y="335" width="4.0" height="12" rx="6" fill="#6E655D"/>
+      <text x="950" y="346" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#A8A29E">0.2%</text>
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="386.5" rx="23.25" fill="none" stroke="#F5A524" stroke-opacity="0.28" stroke-width="1.5"/>
+</svg>

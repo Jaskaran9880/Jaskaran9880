@@ -13,7 +13,7 @@ const QUERY = `query($login: String!, $from: DateTime!, $to: DateTime!) {
     followers { totalCount }
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false, orderBy: { field: STARGAZERS, direction: DESC }) {
       totalCount
-      nodes { stargazerCount isPrivate }
+      nodes { name description url stargazerCount pushedAt isPrivate languages(first: 10) { edges { size node { name } } } }
     }
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
@@ -35,10 +35,35 @@ export async function fetchSignalData(username, token) {
   const user = payload.data.user;
   const days = user.contributionsCollection.contributionCalendar.weeks.flatMap((week) => week.contributionDays);
   const publicRepos = user.repositories.nodes.filter((repo) => !repo.isPrivate);
+  const languageBytes = new Map();
+  for (const repo of publicRepos) {
+    for (const edge of repo.languages.edges) {
+      const name = edge.node.name;
+      languageBytes.set(name, (languageBytes.get(name) || 0) + edge.size);
+    }
+  }
+  const languages = [...languageBytes.entries()].map(([name, bytes]) => ({ name, bytes })).sort((a, b) => b.bytes - a.bytes);
+  const repos = publicRepos
+    .map((repo) => {
+      const repoLangs = repo.languages.edges.map((edge) => ({ name: edge.node.name, size: edge.size })).sort((a, b) => b.size - a.size);
+      const repoTotal = Math.max(1, repoLangs.reduce((sum, item) => sum + item.size, 0));
+      return {
+        name: repo.name,
+        description: repo.description || "",
+        url: repo.url,
+        stars: repo.stargazerCount,
+        pushedAt: repo.pushedAt,
+        language: repoLangs[0]?.name || "",
+        languageShare: repoLangs[0] ? Math.round((repoLangs[0].size / repoTotal) * 100) : 0
+      };
+    })
+    .sort((a, b) => new Date(b.pushedAt) - new Date(a.pushedAt));
   return {
+    languages,
+    repos,
     days,
     total: user.contributionsCollection.contributionCalendar.totalContributions,
-    repos: publicRepos.length,
+    repoCount: publicRepos.length,
     stars: publicRepos.reduce((sum, repo) => sum + repo.stargazerCount, 0),
     followers: user.followers.totalCount
   };
@@ -176,12 +201,178 @@ function dataWeeks(stats) {
   return weeks.slice(-53);
 }
 
+const LANGUAGE_CODES = { Kotlin: "KT", JavaScript: "JS", TypeScript: "TS", Python: "PY", HTML: "HT", CSS: "CS", "C++": "C+", "C#": "C#", C: "C", Java: "JV", PowerShell: "PS", Shell: "SH", Other: "OT" };
+
+export function renderLanguageCard(username, languages) {
+  const W = 1000;
+  const top = languages.slice(0, 6);
+  const restBytes = languages.slice(6).reduce((sum, item) => sum + item.bytes, 0);
+  if (restBytes > 0) top.push({ name: "Other", bytes: restBytes });
+  const total = Math.max(1, top.reduce((sum, item) => sum + item.bytes, 0));
+  const palette = ["#F5A524", "#FFC65C", "#E0961C", "#D97706", "#A6660F", "#8A7A6A", "#6E655D"];
+  const rowHeight = 36;
+  const height = 122 + top.length * rowHeight + 14;
+  const rows = top.map((item, index) => {
+    const y = 118 + index * rowHeight;
+    const percent = (item.bytes / total) * 100;
+    const width = Math.max(4, ((W - 50 - 200 - 70) * item.bytes) / total);
+    const code = LANGUAGE_CODES[item.name] || item.name.slice(0, 2).toUpperCase();
+    const color = palette[index % palette.length];
+    return `<rect x="50" y="${y - 4}" width="24" height="24" rx="6" fill="${color}" fill-opacity="0.22" stroke="${color}" stroke-opacity="0.5"/>
+      <text x="62" y="${y + 12}" text-anchor="middle" font-family="${FONT}" font-size="10" font-weight="800" fill="${color}">${escapeXml(code)}</text>
+      <text x="86" y="${y + 12}" font-family="${FONT}" font-size="14" font-weight="600" fill="${COLORS.text}">${escapeXml(item.name)}</text>
+      <rect x="200" y="${y + 1}" width="${W - 50 - 200 - 70}" height="12" rx="6" fill="${COLORS.track}"/>
+      <rect x="200" y="${y + 1}" width="${width.toFixed(1)}" height="12" rx="6" fill="${color}"/>
+      <text x="${W - 50}" y="${y + 12}" text-anchor="end" font-family="${FONT}" font-size="13" font-weight="700" fill="${COLORS.muted}">${percent.toFixed(1)}%</text>`;
+  }).join("\n    ");
+  const body = `    <text x="50" y="50" font-family="${FONT}" font-size="14" font-weight="700" letter-spacing="3" fill="${COLORS.primary}">POWERS · LANGUAGE ACTIVITY</text>
+    <text x="50" y="74" font-family="${FONT}" font-size="13" fill="${COLORS.muted}">Code bytes across public repositories · @${escapeXml(username)}</text>
+    <line x1="50" y1="92" x2="${W - 50}" y2="92" stroke="${COLORS.grid}"/>
+    ${rows}`;
+  return card(W, height, 24, body);
+}
+
+function relativeTime(iso) {
+  const days = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 86400000));
+  if (days === 0) return "Updated today";
+  if (days === 1) return "Updated 1 day ago";
+  if (days < 30) return `Updated ${days} days ago`;
+  const months = Math.round(days / 30);
+  return months <= 1 ? "Updated 1 month ago" : `Updated ${months} months ago`;
+}
+
+function compactCount(value) {
+  return value >= 1000 ? `${(value / 1000).toFixed(1)}K` : String(value);
+}
+
+const STRIP_THUMBS = [
+  ["#7A3410", "#D98A3D", "#F7C982"],
+  ["#8C3B1C", "#E07B39", "#F5B05C"],
+  ["#5E2A12", "#B45309", "#F0A24E"],
+  ["#6B2E0E", "#C2622A", "#F2B872"]
+];
+
+function wrapText(text, maxChars, maxLines) {
+  const words = String(text).split(/\s+/);
+  const lines = [];
+  let line = "";
+  for (const word of words) {
+    if ((line + " " + word).trim().length > maxChars) {
+      lines.push(line);
+      line = word;
+      if (lines.length === maxLines) break;
+    } else line = (line + " " + word).trim();
+  }
+  if (lines.length < maxLines && line) lines.push(line);
+  const consumed = lines.join(" ").length;
+  if (consumed < String(text).length - 1 && lines.length) lines[lines.length - 1] = lines[lines.length - 1].replace(/.{2}$/, "$&…");
+  return lines;
+}
+
+export function renderProjectStrip(config) {
+  const W = 1000;
+  const projects = config.projects.slice(0, 4);
+  const pad = 50;
+  const gap = 16;
+  const cardW = (W - pad * 2 - gap * (projects.length - 1)) / projects.length;
+  const cardY = 68;
+  const thumbH = 96;
+  const cardH = 190;
+  let defs = "";
+  const cards = projects.map((project, index) => {
+    const x = pad + index * (cardW + gap);
+    const [c1, c2, c3] = STRIP_THUMBS[index % STRIP_THUMBS.length];
+    const title = project.name.toUpperCase();
+    const summaryLines = wrapText(project.summary, Math.floor(cardW / 6.1), 2);
+    defs += `<linearGradient id="thumb${index}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="0.6" stop-color="${c2}"/><stop offset="1" stop-color="${c3}"/></linearGradient><clipPath id="cardclip${index}"><rect x="${x}" y="${cardY}" width="${cardW}" height="${cardH}" rx="14"/></clipPath>`;
+    return `<g clip-path="url(#cardclip${index})">
+      <rect x="${x}" y="${cardY}" width="${cardW}" height="${thumbH}" fill="url(#thumb${index})"/>
+      <circle cx="${x + cardW - 34}" cy="${cardY + 34}" r="40" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="10"/>
+      <circle cx="${x + cardW - 12}" cy="${cardY + 60}" r="22" fill="#FFFFFF" fill-opacity="0.1"/>
+      <rect x="${x}" y="${cardY}" width="${cardW}" height="${thumbH}" fill="#140F0C" fill-opacity="0.18"/>
+      <text x="${x + 16}" y="${cardY + thumbH - 16}" font-family="${FONT}" font-size="21" font-weight="900" letter-spacing="0.2" fill="#FFFFFF">${escapeXml(title)}</text>
+      <rect x="${x}" y="${cardY + thumbH}" width="${cardW}" height="${cardH - thumbH}" fill="#FFFFFF" fill-opacity="0.05"/>
+      <text x="${x + 16}" y="${cardY + thumbH + 24}" font-family="${FONT}" font-size="12" font-weight="700" fill="${COLORS.primary}">S1·E${index + 1} <tspan fill="${COLORS.faint}" font-weight="400">· ${escapeXml(project.focus)}</tspan></text>
+      ${summaryLines.map((line, lineIndex) => `<text x="${x + 16}" y="${cardY + thumbH + 46 + lineIndex * 16}" font-family="${FONT}" font-size="12" fill="${COLORS.muted}">${escapeXml(line)}</text>`).join("")}
+    </g>`;
+  }).join("\n    ");
+  const body = `<defs>${defs}</defs>
+    <text x="50" y="46" font-family="${FONT}" font-size="22" font-weight="800" fill="${COLORS.text}">Continue building</text>
+    <text x="262" y="45" font-family="${FONT}" font-size="12" fill="${COLORS.muted}">currently shipping</text>
+    <text x="${W - 50}" y="44" text-anchor="end" font-family="${FONT}" font-size="12" fill="${COLORS.muted}">@${escapeXml(config.profile.username)}</text>
+    ${cards}`;
+  return card(W, cardY + cardH + 22, 24, body);
+}
+
+export function renderProjectList(config, repos) {
+  const W = 1000;
+  const pad = 50;
+  const gap = 14;
+  const colW = (W - pad * 2 - gap) / 2;
+  const rowH = 138;
+  const username = config.profile.username;
+  const entries = [];
+  for (const project of config.projects) {
+    const slug = project.url.split("/").pop().toLowerCase();
+    if (slug === username.toLowerCase()) continue;
+    const live = repos.find((repo) => repo.name.toLowerCase() === slug);
+    entries.push({ ...(live || { description: project.summary, stars: 0, pushedAt: new Date().toISOString(), language: project.focus.split(" ")[0], languageShare: 100 }), title: project.name, url: project.url });
+  }
+  for (const repo of repos) {
+    if (entries.length >= 3) break;
+    if (repo.name.toLowerCase() === username.toLowerCase()) continue;
+    if (!entries.some((entry) => entry.url && entry.url.toLowerCase() === repo.url.toLowerCase())) entries.push({ ...repo, title: repo.name });
+  }
+  const cells = entries.slice(0, 4);
+  const body = [];
+  let maxY = 0;
+  cells.forEach((repo, index) => {
+    const x = pad + (index % 2) * (colW + gap);
+    const y = 84 + Math.floor(index / 2) * (rowH + gap);
+    maxY = Math.max(maxY, y + rowH);
+    const descLines = wrapText(repo.description || "Personal project", Math.floor((colW - 36) / 6.3), 2);
+    const pct = Math.max(0, Math.min(100, repo.languageShare));
+    const circumference = 2 * Math.PI * 22;
+    const dash = (pct / 100) * circumference;
+    const ringColor = ["#F5A524", "#FFC65C", "#E0961C", "#D97706"][index % 4];
+    const pillWidth = Math.min(colW - 120, Math.max(48, (repo.language || "Code").length * 7.5 + 22));
+    body.push(`<rect x="${x}" y="${y}" width="${colW}" height="${rowH}" rx="14" fill="#FFFFFF08" stroke="${COLORS.border}" stroke-opacity="0.16"/>
+      <circle cx="${x + colW - 26}" cy="${y + 22}" r="3.5" fill="${ringColor}"/>
+      <text x="${x + 18}" y="${y + 30}" font-family="${FONT}" font-size="19" font-weight="800" fill="${COLORS.text}">${escapeXml(repo.title)}</text>
+      ${descLines.map((line, lineIndex) => `<text x="${x + 18}" y="${y + 52 + lineIndex * 16}" font-family="${FONT}" font-size="12" fill="${COLORS.muted}">${escapeXml(line)}</text>`).join("")}
+      <rect x="${x + 18}" y="${y + 84}" width="${pillWidth}" height="22" rx="6" fill="${ringColor}" fill-opacity="0.16"/>
+      <text x="${x + 29}" y="${y + 99}" font-family="${FONT}" font-size="11" font-weight="700" fill="${ringColor}">${escapeXml(repo.language || "Code")}</text>
+      <text x="${x + 18}" y="${y + 124}" font-family="${FONT}" font-size="12" fill="${COLORS.muted}">★ ${compactCount(repo.stars)}   ·   ${relativeTime(repo.pushedAt)}</text>
+      <circle cx="${x + colW - 52}" cy="${y + rowH - 42}" r="22" fill="none" stroke="${COLORS.track}" stroke-width="5"/>
+      <circle cx="${x + colW - 52}" cy="${y + rowH - 42}" r="22" fill="none" stroke="${ringColor}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${dash.toFixed(1)} ${(circumference - dash).toFixed(1)}" transform="rotate(-90 ${x + colW - 52} ${y + rowH - 42})"/>
+      <text x="${x + colW - 52}" y="${y + rowH - 38}" text-anchor="middle" font-family="${FONT}" font-size="12" font-weight="800" fill="${COLORS.text}">${pct}%</text>`);
+  });
+  const index = cells.length;
+  if (index < 4) {
+    const x = pad + (index % 2) * (colW + gap);
+    const y = 84 + Math.floor(index / 2) * (rowH + gap);
+    maxY = Math.max(maxY, y + rowH);
+    body.push(`<a href="https://github.com/${escapeXml(username)}?tab=repositories">
+      <rect x="${x}" y="${y}" width="${colW}" height="${rowH}" rx="14" fill="none" stroke="${COLORS.border}" stroke-opacity="0.28" stroke-dasharray="6 6"/>
+      <text x="${x + colW / 2}" y="${y + rowH / 2 + 2}" text-anchor="middle" font-family="${FONT}" font-size="16" font-weight="700" fill="${COLORS.primary}">More on GitHub →</text>
+      <text x="${x + colW / 2}" y="${y + rowH / 2 + 26}" text-anchor="middle" font-family="${FONT}" font-size="12" fill="${COLORS.muted}">every project lives here</text>
+    </a>`);
+  }
+  const height = maxY + 26;
+  const content = `    <text x="50" y="48" font-family="${FONT}" font-size="14" font-weight="700" letter-spacing="3" fill="${COLORS.primary}">PROJECTS.LIST</text>
+    <text x="220" y="48" font-family="'Consolas', 'Courier New', monospace" font-size="12" fill="${COLORS.faint}">//projects · all</text>
+    <text x="${W - 50}" y="48" text-anchor="end" font-family="${FONT}" font-size="12" fill="${COLORS.muted}">${cells.length} projects</text>
+    <line x1="50" y1="64" x2="${W - 50}" y2="64" stroke="${COLORS.grid}"/>
+    ${body.join("\n    ")}`;
+  return card(W, height, 24, content);
+}
+
 export function renderSignalCard(username, data, stats) {
   const W = 1000;
   const items = [
     { label: "STARS", value: data.stars, hint: "across public repos" },
     { label: "CONTRIBUTIONS", value: stats.total, hint: "in the last year" },
-    { label: "REPOS", value: data.repos, hint: "public repositories" },
+    { label: "REPOS", value: data.repoCount, hint: "public repositories" },
     { label: "FOLLOWERS", value: data.followers, hint: "watching the build" }
   ];
   const max = Math.max(1, ...items.map((item) => item.value));

@@ -1,10 +1,10 @@
 {
-  "generator": "cinematic-v1",
-  "version": "ae5336ec",
+  "generator": "cinematic-v2",
+  "version": "f4b162c7",
   "assets": {
-    "desktopDark": "cinematic-ae5336ec-dark.svg",
-    "desktopLight": "cinematic-ae5336ec-light.svg",
-    "mobileDark": "cinematic-ae5336ec-mobile-dark.svg",
-    "mobileLight": "cinematic-ae5336ec-mobile-light.svg"
+    "desktopDark": "cinematic-f4b162c7-dark.svg",
+    "desktopLight": "cinematic-f4b162c7-light.svg",
+    "mobileDark": "cinematic-f4b162c7-mobile-dark.svg",
+    "mobileLight": "cinematic-f4b162c7-mobile-light.svg"
   }
 }
