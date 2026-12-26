@@ -144,6 +144,16 @@ ${config.research.narrative}
 ${renderTechStack(config.techStack)}
 </p>
 
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="./assets/signal/contribution-activity.svg" alt="Contribution activity" width="100%">
+</p>
+
+<p align="center">
+  <img src="./assets/signal/profile-signal.svg" alt="Profile signal" width="100%">
+</p>
+
 ## 📊 GitHub Stats
 
 <div align="center">

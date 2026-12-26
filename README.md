@@ -63,6 +63,16 @@ I am a student exploring software development through Android apps built with Ko
 <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="./assets/signal/contribution-activity.svg" alt="Contribution activity" width="100%">
+</p>
+
+<p align="center">
+  <img src="./assets/signal/profile-signal.svg" alt="Profile signal" width="100%">
+</p>
+
 ## 📊 GitHub Stats
 
 <div align="center">
