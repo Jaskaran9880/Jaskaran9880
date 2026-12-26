@@ -2,7 +2,10 @@ name: Update profile activity
 
 on:
   schedule:
-    - cron: "17 1 * * *"
+    # Refresh every 3 hours so contribution counts stay close to GitHub's live graph.
+    - cron: "17 */3 * * *"
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
