@@ -20,13 +20,13 @@
 
 Student at Lovely Professional University building practical Android and web projects with Kotlin, Jetpack Compose, Python, and JavaScript.
 
-Currently maintaining Limusic for Android — Enhanced Fork, a personal build of the open-source Kotlin music client with manual tap-to-crossfade, queue fixes, and signed releases with in-app updates.
+Building NeoFace, an open-source Windows face-unlock tool written in Python and C++, and exploring Android with Kotlin and Jetpack Compose.
 
 Learning in public and growing my software development skills one commit at a time.
 
 ## 🔄 Now
 
-- Building and maintaining Limusic for Android (Enhanced Fork) in Kotlin and Jetpack Compose
+- Building NeoFace — open-source Windows face unlock in Python and C++
 - Building NeoFace — open-source face unlock for Windows using a plain RGB webcam (Python + C++)
 - Learning modern web development (HTML, CSS, JavaScript)
 
@@ -34,7 +34,7 @@ Learning in public and growing my software development skills one commit at a ti
 
 | Area | What I am exploring |
 | --- | --- |
-| **Android Development** | Building Kotlin and Jetpack Compose apps; currently enhancing Limusic for Android with playback features, queue fixes, and release tooling. |
+| **Android Development** | Building Kotlin and Jetpack Compose apps while growing Android development skills through practical projects. |
 | **Python** | Building Python projects like NeoFace (Windows face unlock with a C++ credential provider) and strengthening fundamentals. |
 | **Web Development** | Building interactive web apps with HTML, CSS, and JavaScript. |
 
@@ -42,7 +42,6 @@ Learning in public and growing my software development skills one commit at a ti
 
 | Project | Focus | Why it matters |
 | --- | --- | --- |
-| [**Limusic Enhanced**](https://github.com/Jaskaran9880/limusic-android) | Android / Kotlin | Enhanced fork of Limusic for Android with manual tap-to-crossfade, queue fixes, fork self-updates, and signed arm64 + universal releases. [Live](https://github.com/Jaskaran9880/limusic-android/releases/latest) |
 | [**NeoFace**](https://github.com/Jaskaran9880/NeoFace) | Python / C++ | Open-source face unlock for any Windows laptop with a plain RGB webcam — no IR camera required. |
 | [**Portfolio**](https://github.com/Jaskaran9880/Jaskaran9880) | Personal portfolio | My personal portfolio and animated GitHub profile, showcasing my projects and journey in software development. [Live](https://jaskaranpreet.runs-on.dev/) |
 
