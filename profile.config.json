@@ -17,7 +17,7 @@
     "primary": "Android & Web Development",
     "direction": "Building practical apps",
     "themes": "Kotlin / Android / Python / Web",
-    "narrative": "I am a student exploring software development through Android apps built with Kotlin and Jetpack Compose, along with Python and web technologies, focused on building real projects that solve everyday problems."
+    "narrative": "I am a student exploring software development through Android apps built with Kotlin and Jetpack Compose, Windows tooling with Python and C++ (NeoFace), and web technologies — focused on building real projects that solve everyday problems."
   },
   "focus": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "name": "Python",
-      "description": "Building foundational skills in Python programming through projects and practice."
+      "description": "Building Python projects like NeoFace (Windows face unlock with a C++ credential provider) and strengthening fundamentals."
     },
     {
       "name": "Web Development",
@@ -41,6 +41,14 @@
       "focus": "Android / Kotlin",
       "summary": "Enhanced fork of Limusic for Android with manual tap-to-crossfade, queue fixes, fork self-updates, and signed arm64 + universal releases.",
       "heroLabel": "Android music app"
+    },
+    {
+      "name": "NeoFace",
+      "url": "https://github.com/Jaskaran9880/NeoFace",
+      "homepage": "",
+      "focus": "Python / C++",
+      "summary": "Open-source face unlock for any Windows laptop with a plain RGB webcam — no IR camera required.",
+      "heroLabel": "Windows face unlock"
     },
     {
       "name": "Portfolio",
@@ -64,7 +72,7 @@
   ],
   "now": [
     "Building and maintaining Limusic for Android (Enhanced Fork) in Kotlin and Jetpack Compose",
-    "Building Python projects and strengthening fundamentals",
+    "Building NeoFace — open-source face unlock for Windows using a plain RGB webcam (Python + C++)",
     "Learning modern web development (HTML, CSS, JavaScript)"
   ],
   "links": [

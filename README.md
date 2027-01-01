@@ -27,7 +27,7 @@ Learning in public and growing my software development skills one commit at a ti
 ## 🔄 Now
 
 - Building and maintaining Limusic for Android (Enhanced Fork) in Kotlin and Jetpack Compose
-- Building Python projects and strengthening fundamentals
+- Building NeoFace — open-source face unlock for Windows using a plain RGB webcam (Python + C++)
 - Learning modern web development (HTML, CSS, JavaScript)
 
 ## 🎯 Current Focus
@@ -35,7 +35,7 @@ Learning in public and growing my software development skills one commit at a ti
 | Area | What I am exploring |
 | --- | --- |
 | **Android Development** | Building Kotlin and Jetpack Compose apps; currently enhancing Limusic for Android with playback features, queue fixes, and release tooling. |
-| **Python** | Building foundational skills in Python programming through projects and practice. |
+| **Python** | Building Python projects like NeoFace (Windows face unlock with a C++ credential provider) and strengthening fundamentals. |
 | **Web Development** | Building interactive web apps with HTML, CSS, and JavaScript. |
 
 ## 💼 Featured Work
@@ -43,11 +43,12 @@ Learning in public and growing my software development skills one commit at a ti
 | Project | Focus | Why it matters |
 | --- | --- | --- |
 | [**Limusic Enhanced**](https://github.com/Jaskaran9880/limusic-android) | Android / Kotlin | Enhanced fork of Limusic for Android with manual tap-to-crossfade, queue fixes, fork self-updates, and signed arm64 + universal releases. [Live](https://github.com/Jaskaran9880/limusic-android/releases/latest) |
+| [**NeoFace**](https://github.com/Jaskaran9880/NeoFace) | Python / C++ | Open-source face unlock for any Windows laptop with a plain RGB webcam — no IR camera required. |
 | [**Portfolio**](https://github.com/Jaskaran9880/Jaskaran9880) | Personal portfolio | My personal portfolio and animated GitHub profile, showcasing my projects and journey in software development. [Live](https://jaskaranpreet.runs-on.dev/) |
 
 ## 🧭 Research Direction
 
-I am a student exploring software development through Android apps built with Kotlin and Jetpack Compose, along with Python and web technologies, focused on building real projects that solve everyday problems.
+I am a student exploring software development through Android apps built with Kotlin and Jetpack Compose, Windows tooling with Python and C++ (NeoFace), and web technologies — focused on building real projects that solve everyday problems.
 
 ## 🛠️ Tech Stack
 
